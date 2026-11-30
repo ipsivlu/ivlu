@@ -9,3 +9,8 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Perfiles es/en reescritos con la hoja de vida y `ProfilePage`; ficha "Médica a cargo" en 19 servicios es/en (`_data/medicas.yml`, `_includes/medica-tratante.html`). Se quitaron credenciales falsas del inglés ("US-trained", "board-certified") y testimonios sin fuente. Commit `a5742a5`.
 - Correcciones de revisor-geo (`68525f2`) y títulos sin palabras cortadas: sin guionado, H1/H2 más pequeños bajo 24rem (`9368b2e`).
 - Queda: 15 datos de la clínica y 6 pendientes nuestros en `ESTADO-DEL-PROYECTO.md`.
+
+### 2026-11-30 — Sombra del H1 del hero sin contorno duplicado en Mac
+
+- La clínica mandó una captura desde Mac: la sombra `0 2px 4px` al 70 % se veía como un segundo contorno bajo los trazos finos de la Bodoni.
+- `.banner-content` en `_includes/css/components/hero.css` pasa a un halo difuso (`0 0 1.5rem` al 55 %) más una sombra de 1 px al 30 %. Captura de la clínica: `material/2026-11-30-captura-sombra-h1-mac.jpeg`.
