@@ -14,3 +14,7 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 
 - La clínica mandó una captura desde Mac: la sombra `0 2px 4px` al 70 % se veía como un segundo contorno bajo los trazos finos de la Bodoni.
 - `.banner-content` en `_includes/css/components/hero.css` pasa a un halo difuso (`0 0 1.5rem` al 55 %) más una sombra de 1 px al 30 %. Captura de la clínica: `material/2026-11-30-captura-sombra-h1-mac.jpeg`.
+
+### 2026-11-30 — Gemas al día: public_suffix 7.1.0, build idéntico al anterior
+
+- `bundle update`: solo cambió public_suffix (7.0.5 → 7.1.0); liquid, rouge, json y terminal-table siguen fijados por Jekyll 4.4. El `_site` nuevo es idéntico al anterior (sin contar sitemaps y feeds).
