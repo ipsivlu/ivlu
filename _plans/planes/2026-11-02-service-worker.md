@@ -1,3 +1,5 @@
+> Estado: vigente (2026-11-02), sin implementar: no existe sw.js al 2026-11-30
+
 # Pendiente: service worker para cachear imágenes, CSS y JS en ivlu
 
 Anotado el 2026-11-02. Sin implementar.
