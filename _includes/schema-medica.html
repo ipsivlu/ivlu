@@ -15,7 +15,7 @@ Parámetro: medica (luisa | ivonne).
     "@type": "Person",
     "name": {{ sm.nombre_schema | jsonify }},
     "honorificPrefix": {% if sm_lang == 'en' %}"Dr."{% else %}"Dra."{% endif %},
-    "jobTitle": {% if sm_lang == 'en' %}"Physician and surgeon"{% else %}"Médica cirujana"{% endif %},
+    "jobTitle": {% if sm_lang == 'en' %}"Physician"{% else %}"Médica cirujana"{% endif %},
     "description": {{ sm.cargo[sm_lang] | jsonify }},
     "image": {{ sm.foto | absolute_url | jsonify }},
     "url": {{ sm.url[sm_lang] | absolute_url | jsonify }},
@@ -24,7 +24,7 @@ Parámetro: medica (luisa | ivonne).
     {%- if sm.miembro %}
     "memberOf": { "@type": "Organization", "name": {{ sm.miembro | jsonify }} },
     {%- endif %}
-    "knowsAbout": {{ sm.conocimientos | jsonify }}
+    "knowsAbout": {{ sm.conocimientos[sm_lang] | jsonify }}
   }
 }
 </script>
