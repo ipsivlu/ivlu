@@ -3,8 +3,8 @@
   align-items: center;
   background: var(--crystal-clear);
   padding-block: 4rem;
-  border-top: 1px solid rgba(204, 175, 102, 0.2);
-  border-bottom: 1px solid rgba(204, 175, 102, 0.2);
+  border-top: 1px solid var(--linea);
+  border-bottom: 1px solid var(--linea);
 
   blockquote,
   .highlight-quote__cta {

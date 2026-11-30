@@ -41,7 +41,7 @@
 
 .testimonial-slide h4 {
   margin-top: 1.5rem;
-  color: #d6b36a;
+  color: var(--secundary);
   font-weight: 600;
 }
 
@@ -54,8 +54,8 @@
   top: 50%;
   transform: translateY(-50%);
   background: none;
-  border: 1px solid #d6b36a;
-  color: #d6b36a;
+  border: 1px solid var(--secundary);
+  color: var(--secundary);
   font-size: 1.2rem;
   padding: 0.4rem 0.8rem;
   cursor: pointer;
@@ -65,7 +65,7 @@
 }
 
 .carousel-btn:hover {
-  background: #d6b36a;
+  background: var(--secundary);
   color: #1a1a1a;
 }
 

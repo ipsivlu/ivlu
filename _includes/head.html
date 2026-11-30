@@ -4,7 +4,7 @@
   <meta name="description" content="{{ page.description | escape }}">
   <!-- <meta name="author" content="{{ site.author }}"> -->
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#ccaf66">
+  <meta name="theme-color" content="#1a1a1c">
   <title>{{ page.title | default: site.title }}</title>
   
   <!-- Open Graph Meta Tags (Facebook, WhatsApp) -->
@@ -52,12 +52,14 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,400..500&display=swap" rel="stylesheet">
   
   {% capture critical_css %}
   {% include critical-css/base.css %}
   {% endcapture %}
-  <style>{{ critical_css }}</style>
+  {%- comment -%} Quita los comentarios /* */ del CSS crítico (presupuesto de 5 KB gzip); el fuente los conserva {%- endcomment -%}
+  {%- assign trozos_css = critical_css | split: '/*' -%}
+  <style>{% for trozo in trozos_css %}{% if forloop.first %}{{ trozo }}{% else %}{{ trozo | append: ' ' | split: '*/' | last }}{% endif %}{% endfor %}</style>
 
   {% if page.layout == 'servicios' or page.layout contains 'servicio' %}
     <link rel="preload" href="{{ '/assets/css/servicios.css' | relative_url }}" as="style" fetchpriority="high" onload="this.onload=null;this.rel='stylesheet'">

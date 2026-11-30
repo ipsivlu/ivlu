@@ -61,7 +61,7 @@
   display: block;
   font-size: 2.5rem;
   font-weight: bold;
-  color: #d7bc73;
+  color: var(--primary);
   margin-bottom: 0.5rem;
 }
 
@@ -107,7 +107,7 @@
   transform: translateY(-50%);
   font-size: 1.5rem;
   font-weight: normal;
-  color: #d7bc73;
+  color: var(--primary);
   transition: transform 0.3s ease;
 }
 
@@ -178,14 +178,14 @@
 .blog-link {
   display: inline-block;
   margin-top: 1rem;
-  color: #d7bc73;
+  color: var(--primary);
   text-decoration: none;
   font-weight: bold;
   transition: color 0.3s ease;
 }
 
 .blog-link:hover {
-  color: #b09a5b;
+  color: var(--accion);
 }
 
 hr {

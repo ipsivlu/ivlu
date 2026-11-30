@@ -1,23 +1,23 @@
 .ivlu-accordion {
-  border: 2px solid #c8aa6e;
+  border: 1px solid var(--linea);
   border-radius: 1rem;
-  box-shadow: 0 4px 12px rgba(200, 170, 110, 0.2);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
   overflow: hidden;
   margin-bottom: 1.5rem;
-  background-color: #fffefc;
-  font-family: 'Helvetica Neue', sans-serif;
+  background-color: var(--text-light);
+  font-family: var(--font-family);
 }
 
 .ivlu-accordion-item {
-  border-bottom: 1px solid #e5d8b2;
+  border-bottom: 1px solid var(--linea);
 }
 
 .ivlu-accordion-header {
-  background-color: #fdf8ef;
+  background-color: var(--crystal-clear);
   padding: 1rem 1.2rem;
   cursor: pointer;
   font-weight: bold;
-  color: #604b25;
+  color: var(--text-dark);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -26,7 +26,7 @@
 }
 
 .ivlu-accordion-header:hover {
-  background-color: #f6eee1;
+  background-color: var(--secundary);
 }
 
 .ivlu-accordion-header span.emoji {
@@ -37,7 +37,7 @@
 .ivlu-accordion-body {
   display: none;
   padding: 1rem 1.2rem;
-  background-color: #fffdf9;
+  background-color: var(--crystal-clear);
   color: #333;
   font-size: 0.95rem;
   line-height: 1.6;
@@ -54,6 +54,6 @@
 .ivlu-accordion-header::after {
   content: "▼";
   font-size: 0.8rem;
-  color: #c8aa6e;
+  color: var(--primary);
   transition: transform 0.2s ease;
 }

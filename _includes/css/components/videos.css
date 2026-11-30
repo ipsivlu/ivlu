@@ -8,7 +8,7 @@
   --video-bg: #0a0a0a;
   --video-placeholder-from: #1a1a1a;
   --video-placeholder-to: #2d2d2d;
-  --video-focus: #c8aa6e;
+  --video-focus: var(--primary);
   --video-shadow: rgba(0, 0, 0, 0.5);
   --video-play-bg: rgba(0, 0, 0, 0.55);
   --video-play-bg-hover: rgba(0, 0, 0, 0.72);

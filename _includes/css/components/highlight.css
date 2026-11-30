@@ -6,7 +6,7 @@
     left: -1.2em;
     top: 0;
     font-size: 2rem;
-    color: #ccaf6667;
+    color: var(--secundary);
     font-weight: 700;
     line-height: 1;
   } 

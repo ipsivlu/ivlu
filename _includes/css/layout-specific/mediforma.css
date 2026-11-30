@@ -5,8 +5,8 @@
   gap: 0;
   margin: 1.5rem 0;
   padding: 1rem 0;
-  border-top: 1px solid rgba(204, 175, 102, 0.35);
-  border-bottom: 1px solid rgba(204, 175, 102, 0.35);
+  border-top: 1px solid var(--linea);
+  border-bottom: 1px solid var(--linea);
 }
 
 .hero-stat {
@@ -14,7 +14,7 @@
   flex-direction: column;
   padding-right: 1.5rem;
   margin-right: 1.5rem;
-  border-right: 1px solid rgba(204, 175, 102, 0.35);
+  border-right: 1px solid var(--linea);
   font-size: 0.9rem;
   line-height: 1.35;
   color: var(--text-dark);
@@ -47,8 +47,8 @@
 /* Full-width tinted section — ritmo visual alterno */
 .mediforma-tinted {
   background: var(--crystal-clear);
-  border-top: 1px solid rgba(204, 175, 102, 0.15);
-  border-bottom: 1px solid rgba(204, 175, 102, 0.15);
+  border-top: 1px solid var(--linea);
+  border-bottom: 1px solid var(--linea);
 }
 
 /* Intermediate CTA strip */
@@ -83,7 +83,7 @@
 }
 
 .mediforma-final-cta h2 {
-  color: var(--primary);
+  color: var(--secundary);
   max-width: none;
 }
 
@@ -91,13 +91,13 @@
   font-size: 0.7rem;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: var(--primary);
+  color: var(--secundary);
   margin: 0;
   width: auto;
 }
 
 .mediforma-final-sub {
-  color: rgba(253, 233, 196, 0.75);
+  color: rgb(255 255 255 / 0.75);
   font-size: 1rem;
   margin: 0;
   width: auto;
@@ -127,7 +127,7 @@
 
 .mediforma-benefits > li {
   padding: 0 2rem;
-  border-left: 1px solid rgba(204, 175, 102, 0.3);
+  border-left: 1px solid var(--linea);
   width: 100%;
 }
 
@@ -185,7 +185,7 @@
   .mediforma-benefits > li {
     padding: 1.5rem 0;
     border-left: none;
-    border-top: 1px solid rgba(204, 175, 102, 0.3);
+    border-top: 1px solid var(--linea);
   }
 
   .mediforma-benefits > li:first-child {
@@ -214,13 +214,13 @@
   grid-template-columns: 2.5rem 1fr;
   gap: 1.75rem;
   padding: 2rem 0;
-  border-top: 1px solid rgba(204, 175, 102, 0.3);
+  border-top: 1px solid var(--linea);
   align-items: start;
   width: 100%;
 }
 
 .mediforma-include-item:last-child {
-  border-bottom: 1px solid rgba(204, 175, 102, 0.3);
+  border-bottom: 1px solid var(--linea);
 }
 
 .mediforma-include-num {
@@ -275,8 +275,8 @@
 
 .mediforma-pillars > li {
   padding: 2.5rem 2rem;
-  border-top: 1px solid rgba(204, 175, 102, 0.3);
-  border-right: 1px solid rgba(204, 175, 102, 0.3);
+  border-top: 1px solid var(--linea);
+  border-right: 1px solid var(--linea);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -294,6 +294,7 @@
 }
 
 .mediforma-pillars svg {
+  color: var(--primary);
   flex-shrink: 0;
   width: 64px;
   height: 64px;
@@ -323,7 +324,7 @@
   .mediforma-pillars > li {
     padding: 2rem 1.5rem;
     border-right: none;
-    border-bottom: 1px solid rgba(204, 175, 102, 0.3);
+    border-bottom: 1px solid var(--linea);
   }
 
   .mediforma-pillars > li:nth-child(n+2) {
@@ -340,8 +341,8 @@
   position: relative;
   margin-top: 2.5rem;
   padding: 3rem 0;
-  border-top: 1px solid rgba(204, 175, 102, 0.3);
-  border-bottom: 1px solid rgba(204, 175, 102, 0.3);
+  border-top: 1px solid var(--linea);
+  border-bottom: 1px solid var(--linea);
   min-height: 280px;
   display: flex;
   align-items: center;
@@ -390,7 +391,7 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background-color: rgba(204, 175, 102, 0.85);
+  background-color: var(--accion);
   color: white;
   border: none;
   font-size: 1.2rem;

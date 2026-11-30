@@ -1,26 +1,27 @@
 /* Root Variables */
 :root {
-  --font-family: system-ui, -apple-system, BlinkMacSystemFont, "Montserrat", sans-serif;
+  /* Paleta y fuentes de beautification.co (nov. 2026) */
+  --font-family: "Barlow", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
   --shadow: 0px 2px 16px rgba(0, 0, 0, 0.42);
   --border-radius: 16px;
   --border-radius-imgs: 24px;
-  
+
   /* Primary Colors */
-  --accion: #7f6d3f;
-  --primary: #ccaf66;
-  --secundary: #fde9c4;
-  --background-light: #fff6e0;
-  --crystal-clear: #fffcf3;
+  --accion: #1a1a1c;
+  --primary: #2e2a39;
+  --secundary: #e9e9ea;
+  --crystal-clear: #f7f7f7;
   --dark: #fefefe;
   --neutral-gray-dark: #c8c8c8;
-  --color-gray: #a3a3a3;
+  --color-gray: #6b6b70;
   --color-gray-light: #e0e0df;
+  --linea: rgb(26 26 28 / 0.12);
 
   /* Background & Borders */
-  --background: #f9f9f9;
   --border-color: rgba(255, 255, 255, 0.1);
   --text-light: #fff;
-  --text-dark: #221e1f;
+  --text-dark: #29292d;
   --bg-white: #fefefe;
   --shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
   --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -56,6 +57,7 @@ body {
   line-height: 1.6;
   font-family: var(--font-family);
   font-size: 16px;
+  color: var(--text-dark);
 }
 
 /* ====================================
@@ -170,12 +172,15 @@ body {
   align-items: center;
   gap: 2em;
   margin-left: auto;
-  font-size: 18px;
-  font-weight: 700;
+  font-size: 15px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
 }
 
 .nav-link {
   color: var(--text-dark);
+  font-weight: inherit;
   text-decoration: none;
   transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
@@ -541,6 +546,16 @@ h5{
   overflow-wrap: break-word; /* correos y URLs largas en títulos legales a 320 px */
 }
 
+/* hyphens: la Bodoni es ancha; a 320 px corta por sílabas */
+h1,
+h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+
 h1 {
   font-size: var(--font-size-h1);
 }
@@ -548,10 +563,13 @@ h1 {
 h2{
   color: var(--primary);
   font-size: var(--font-size-h2);
+  font-weight: 400;
+  text-transform: uppercase;
 }
 
 h3 {
   font-size: var(--font-size-h3);
+  font-weight: 500;
   color: var(--color-gray);
 }
 
@@ -896,8 +914,8 @@ iframe {
   gap: 0;
   margin: 1.5rem 0;
   padding: 1rem 0;
-  border-top: 1px solid rgba(204, 175, 102, 0.35);
-  border-bottom: 1px solid rgba(204, 175, 102, 0.35);
+  border-top: 1px solid var(--linea);
+  border-bottom: 1px solid var(--linea);
 }
 
 .hero-stat {
@@ -905,7 +923,7 @@ iframe {
   flex-direction: column;
   padding-right: 1.5rem;
   margin-right: 1.5rem;
-  border-right: 1px solid rgba(204, 175, 102, 0.35);
+  border-right: 1px solid var(--linea);
   font-size: 0.9rem;
   line-height: 1.35;
   color: var(--text-dark);

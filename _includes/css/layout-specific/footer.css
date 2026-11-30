@@ -1,11 +1,6 @@
 footer {
-  background: rgb(204, 175, 102);
-  background: linear-gradient(
-    180deg,
-    rgba(204, 175, 102, 1) 0%,
-    rgba(253, 233, 196, 1) 0%,
-    rgba(254, 254, 254, 1) 100%
-  );
+  background: var(--crystal-clear);
+  border-top: 1px solid var(--linea);
 }
 
 .footer-logo img {

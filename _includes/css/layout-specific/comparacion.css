@@ -130,7 +130,7 @@
 }
 
 .slider-button svg {
-  color: var(--primary, #ccaf66);
+  color: var(--primary);
   transition: transform 0.2s ease;
 }
 
@@ -173,7 +173,7 @@
 }
 
 .before-after-wrapper:focus {
-  outline: 2px solid var(--primary, #ccaf66);
+  outline: 2px solid var(--primary);
   outline-offset: 2px;
 }
 

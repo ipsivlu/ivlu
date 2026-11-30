@@ -1,6 +1,7 @@
 /* CALM Button System - 2026
    Calm Design principles: reduced cognitive load, subtle feedback,
-   accessible states, touch-friendly sizing */
+   accessible states, touch-friendly sizing.
+   Estilo de beautification.co: carbón sólido, mayúsculas espaciadas. */
 
 .buttons {
   display: inline-flex;
@@ -12,9 +13,10 @@
   max-width: max-content;
   padding: 16px 32px;
   text-align: center;
-  font-size: var(--font-size-p);
+  font-size: 0.9375rem;
   font-weight: 500;
-  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
   transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
   border-radius: 8px;
   cursor: pointer;
@@ -29,47 +31,59 @@
   outline-offset: 3px;
 }
 
-/* CALM: Primary button - Dorado CALM */
+/* Botón de conversión: el único sólido de cada pantalla */
 .btn-primary {
-  color: #2c1810;
-  background: linear-gradient(135deg, #d4b878 0%, #c9a460 100%);
-  border: 2px solid #b8944f;
+  color: var(--text-light);
+  background: var(--accion);
+  border: 2px solid var(--accion);
   box-shadow: 0 1px 3px rgba(0,0,0,0.08);
 }
 
 .btn-primary:hover {
-  color: #2c1810;
-  background: linear-gradient(135deg, #c9a460 0%, #b8944f 100%);
-  border-color: #a88a48;
+  color: var(--text-light);
+  background: var(--primary);
+  border-color: var(--primary);
   box-shadow: 0 4px 12px rgba(0,0,0,0.15);
   transform: translateY(-1px);
   text-decoration: none;
 }
 
 .btn-primary:active {
-  background: linear-gradient(135deg, #c0a060 0%, #b09048 100%);
+  background: #000;
   transform: translateY(0);
   box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+/* Sobre las franjas oscuras el carbón no se distingue: se invierte a blanco */
+:is(.cta-band, .mediforma-final-cta) .btn-primary {
+  color: var(--accion);
+  background: var(--text-light);
+  border-color: var(--text-light);
+}
+
+:is(.cta-band, .mediforma-final-cta) .btn-primary:hover {
+  color: var(--accion);
+  background: var(--secundary);
+  border-color: var(--secundary);
 }
 
 /* CALM: Secondary button - subtle outlined */
 .btn-secondary {
   background: transparent;
-  color: var(--primary);
-  border: 2px solid #d4c4a8;
+  color: var(--accion);
+  border: 1px solid var(--accion);
   box-shadow: none;
 }
 
 .btn-secondary:hover {
-  background: rgba(212, 196, 168, 0.15);
-  border-color: #c4b496;
-  color: #5c4a35;
+  background: var(--crystal-clear);
+  color: var(--accion);
   transform: translateY(-1px);
   text-decoration: none;
 }
 
 .btn-secondary:active {
-  background: rgba(212, 196, 168, 0.25);
+  background: var(--secundary);
   transform: translateY(0);
 }
 

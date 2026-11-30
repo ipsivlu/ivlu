@@ -80,7 +80,7 @@
   bottom: 6px;
   left: 50%;
   transform: translateX(-50%);
-  background: rgba(184, 160, 101, 0.8);
+  background: rgb(26 26 28 / 0.8);
   padding: 1rem 1.5rem;
   color: white;
   font-weight: bold;
@@ -93,7 +93,7 @@
 }
 
 .gallery-text:hover {
-  background: rgba(184, 160, 101, 0.95);
+  background: rgb(26 26 28 / 0.95);
   text-decoration: none;
   color: white;
   opacity: 1;
@@ -119,7 +119,7 @@
 
 .gallery-prev, 
 .gallery-next {
-  background: rgba(184, 160, 101, 0.8);
+  background: rgb(26 26 28 / 0.8);
   color: white;
   border: none;
   border-radius: 50%;

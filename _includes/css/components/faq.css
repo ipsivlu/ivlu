@@ -4,12 +4,12 @@
 }
 
 .faq-card {
-  border-top: 1px solid rgba(204, 175, 102, 0.3);
+  border-top: 1px solid var(--linea);
   padding: 1.5rem 0;
 }
 
 .faq-card:last-child {
-  border-bottom: 1px solid rgba(204, 175, 102, 0.3);
+  border-bottom: 1px solid var(--linea);
 }
 
 .faq-card__q {

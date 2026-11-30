@@ -162,23 +162,14 @@ header:not(.banner){padding-top: 11em;}
 }
 
 .banner-doctoras__ribbon {
-  background: linear-gradient(
-    90deg,
-    #7a5c0a 0%,
-    #c9940d 15%,
-    #f0c030 35%,
-    #fbe97a 50%,
-    #f0c030 65%,
-    #c9940d 85%,
-    #7a5c0a 100%
-  );
+  background: var(--text-light);
   padding: 0.55em 2.2em;
   display: inline-block;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
 }
 
 .banner-doctoras__ribbon span {
-  color: #000;
+  color: var(--accion);
   font-family: var(--font-family);
   font-size: clamp(0.85rem, 1.6vw, 1.3rem);
   font-weight: 700;

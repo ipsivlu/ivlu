@@ -41,7 +41,7 @@
   background: linear-gradient(
     180deg,
     rgba(254, 254, 254, 1) 6%,
-    rgba(253, 233, 196, 1) 100%
+    rgba(247, 247, 247, 1) 100%
   );
 
   div img {
@@ -100,7 +100,7 @@
 
 .stars {
   font-size: 1.4rem;
-  color: #ffd700;
+  color: var(--accion);
 }
 
 .testimonial-author span {
@@ -350,4 +350,15 @@
   li::marker {
     list-style: none;
   }
+}
+/* Botón del formulario de Kommo: su script lo pinta en línea con el dorado de su panel.
+   Va de contorno porque el sólido de esa pantalla es "Agenda tu cita". */
+.contact-details #amoforms_action_btn {
+  background: transparent !important;
+  color: var(--accion) !important;
+  border: 1px solid var(--accion) !important;
+  box-shadow: none !important;
+  font-family: var(--font-family) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
 }
