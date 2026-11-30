@@ -1,0 +1,50 @@
+# Médicas de IVLU. Fuente: hojas de vida enviadas por las doctoras (30-nov-2026).
+# Lo usan _includes/medica-tratante.html (ficha en cada servicio) y _includes/schema-medica.html
+# (datos estructurados del perfil). No se agrega nada que no esté en la hoja de vida.
+
+luisa:
+  nombre: "Dra. Luisa Antía"
+  nombre_en: "Dr. Luisa Antía"
+  nombre_schema: "Luisa Antía"
+  foto: "/assets/images/dra-luisa-ivlu.avif"
+  url:
+    es: "/es/doctora-luisa/"
+    en: "/en/dr-luisa/"
+  cargo:
+    es: "Médica cirujana · Medicina estética · Rejuvenecimiento facial · Manejo médico de la obesidad"
+    en: "Physician and surgeon · Aesthetic medicine · Facial rejuvenation · Medical obesity management"
+  principio:
+    es: "Rejuvenecer sin transformar, mejorar sin exagerar y preservar la identidad de cada rostro."
+    en: "Rejuvenate without transforming, improve without exaggerating and preserve the identity of every face."
+  enfoque:
+    es: "Su abordaje parte del conocimiento anatómico y de una evaluación individual para elegir el tratamiento que da armonía al rostro."
+    en: "Her approach starts from anatomical knowledge and an individual assessment to choose the treatment that brings harmony to the face."
+  conocimientos: ["Medicina estética", "Rejuvenecimiento facial no quirúrgico", "Ácido hialurónico", "Bioestimuladores de colágeno", "Toxina botulínica", "Relleno de labios", "Manejo médico de la obesidad"]
+  estudios:
+    - "Universidad El Bosque"
+    - "Universidad del Tolima"
+    - "Universidad de los Andes"
+  miembro: "Sociedad Internacional de Rejuvenecimiento Facial No Quirúrgico (SIRF)"
+
+ivonne:
+  nombre: "Dra. Ivonne Camacho"
+  nombre_en: "Dr. Ivonne Camacho"
+  nombre_schema: "Ivonne Vanessa Camacho"
+  foto: "/assets/images/dra-ivon-ivlu.avif"
+  url:
+    es: "/es/doctora-ivonne/"
+    en: "/en/dr-ivonne/"
+  cargo:
+    es: "Médica cirujana · Medicina estética · Tricología y restauración capilar"
+    en: "Physician and surgeon · Aesthetic medicine · Trichology and hair restoration"
+  principio:
+    es: "Preservar la naturalidad, abordar integralmente las necesidades de cada paciente y priorizar decisiones terapéuticas fundamentadas en la valoración médica."
+    en: "Preserve naturalness, address each patient's needs as a whole and base every treatment decision on the medical assessment."
+  enfoque:
+    es: "Hace la valoración médica inicial, planea el procedimiento de forma personalizada y hace el seguimiento de cada caso."
+    en: "She carries out the initial medical assessment, plans each procedure individually and follows up on every case."
+  conocimientos: ["Medicina estética", "Tricología", "Restauración capilar", "Implante capilar", "Manejo médico de la obesidad"]
+  estudios:
+    - "Universidad El Bosque"
+    - "Universidad del Tolima"
+    - "Universidad de los Andes"

@@ -8,6 +8,7 @@ layout: compress
 {% include css/components/gallery.css %}
 {% include css/components/highlight.css %}
 {% include css/components/highlight_quote.css %}
+{% include css/components/medica.css %}
 {% include css/components/testimonios.css %}
 {% include css/components/videos.css %}
 {% include css/components/faq.css %}

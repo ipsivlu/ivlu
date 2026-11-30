@@ -87,6 +87,16 @@
   transform: translateY(0);
 }
 
+/* Flecha de los botones de contorno: el layout compress borra el espacio previo */
+.buttons .flecha {
+  margin-inline-start: 0.6em;
+  transition: transform 0.2s ease-out;
+}
+
+.buttons:hover .flecha {
+  transform: translateX(3px);
+}
+
 /* CALM: Loading/disabled states */
 .buttons:disabled,
 .buttons.is-loading {

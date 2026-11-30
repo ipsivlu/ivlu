@@ -1,0 +1,25 @@
+{%- comment -%}
+Ficha de la médica a cargo de un tratamiento. Va justo antes de la franja final de agendamiento
+de cada servicio: responde "¿quién me atiende?" antes de pedir la cita.
+Parámetros:
+  medica      luisa | ivonne (clave de _data/medicas.yml)
+  titulo      H2 con el nombre y la formación que aplica a ese servicio
+  credencial  frase con la formación de la hoja de vida que respalda ese servicio
+Todo dato sale de _data/medicas.yml o de la hoja de vida: nada inventado.
+{%- endcomment -%}
+{%- assign mt_lang = page.lang | default: site.default_lang | default: 'es' -%}
+{%- assign mt = site.data.medicas[include.medica] -%}
+{%- if mt_lang == 'en' -%}{%- assign mt_nombre = mt.nombre_en -%}{%- else -%}{%- assign mt_nombre = mt.nombre -%}{%- endif -%}
+<section class="wrapper medica" aria-labelledby="medica-{{ include.medica }}">
+  <img class="medica__foto" src="{{ mt.foto | relative_url }}" alt="{% if mt_lang == 'en' %}{{ mt_nombre }}, physician at IVLU Bogotá{% else %}{{ mt_nombre }}, médica de IVLU en Bogotá{% endif %}" width="520" height="520" loading="lazy" decoding="async">
+  <div class="flow">
+    <p class="medica__etiqueta">{% if mt_lang == 'en' %}Physician in charge of your treatment{% else %}Médica a cargo de tu tratamiento{% endif %}</p>
+    <h2 id="medica-{{ include.medica }}">{{ include.titulo }}</h2>
+    <p>{{ include.credencial }} {{ mt.enfoque[mt_lang] }}</p>
+    <blockquote class="medica__cita">
+      <p>{% if mt_lang == 'en' %}“{{ mt.principio.en }}”{% else %}«{{ mt.principio.es }}»{% endif %}</p>
+      <cite>{{ mt_nombre }}</cite>
+    </blockquote>
+    <a class="buttons btn-secondary" href="{{ mt.url[mt_lang] | relative_url }}">{% if mt_lang == 'en' %}Read {{ mt_nombre }}’s profile{% else %}Ver el perfil de la {{ mt_nombre }}{% endif %} <span class="flecha" aria-hidden="true">→</span></a>
+  </div>
+</section>

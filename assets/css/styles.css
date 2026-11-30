@@ -7,6 +7,7 @@ layout: compress
 {% include css/page-types/home.css %}
 {% include css/components/testimonios.css %}
 {% include css/components/highlight_quote.css %}
+{% include css/components/medica.css %}
 {% include css/components/highlight.css %}
 {% include css/components/cards.css %}
 {% include css/components/gallery.css %}
