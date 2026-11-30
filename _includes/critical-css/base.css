@@ -546,19 +546,23 @@ h5{
   overflow-wrap: break-word; /* correos y URLs largas en títulos legales a 320 px */
 }
 
+/* Bodoni Moda ajusta el contraste al tamaño (eje opsz): a 36-44 px los trazos finos
+   casi desaparecen, sobre todo en mayúsculas. Fijar opsz 18 los engrosa sin perder el estilo */
 h1,
 h2 {
   font-family: var(--font-display);
   font-weight: 500;
+  font-variation-settings: "opsz" 18;
   letter-spacing: -0.02em;
 }
 
 /* Títulos sin cortar palabras: en pantallas angostas la Bodoni baja hasta que
-   "Rejuvenecimiento" o "Contraindicaciones" caben enteras (medido a 320 px) */
+   "Rejuvenecimiento" o "Contraindicaciones" caben enteras (medido a 320 px: la H2
+   en mayúsculas, peso 500 y opsz 18 ocupa 258 px a 21 px de los 273 disponibles) */
 @media (max-width: 24rem) {
   :root {
     --font-size-h1: 1.625rem;
-    --font-size-h2: 1.5rem;
+    --font-size-h2: 1.3125rem;
   }
 }
 
@@ -569,8 +573,8 @@ h1 {
 h2{
   color: var(--primary);
   font-size: var(--font-size-h2);
-  font-weight: 400;
   text-transform: uppercase;
+  letter-spacing: 0.02em; /* las mayúsculas necesitan aire; juntas se empastan */
 }
 
 h3 {

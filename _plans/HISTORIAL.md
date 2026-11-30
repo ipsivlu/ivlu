@@ -18,3 +18,8 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 ### 2026-11-30 — Gemas al día: public_suffix 7.1.0, build idéntico al anterior
 
 - `bundle update`: solo cambió public_suffix (7.0.5 → 7.1.0); liquid, rouge, json y terminal-table siguen fijados por Jekyll 4.4. El `_site` nuevo es idéntico al anterior (sin contar sitemaps y feeds).
+
+### 2026-11-30 — Títulos en Bodoni legibles: trazos finos más gruesos en H1 y H2
+
+- Los H2 en mayúsculas (p. ej. "Testimonios de pacientes de IVLU") perdían los trazos finos: el eje `opsz` automático de Bodoni Moda daba el corte de máximo contraste a 36-44 px.
+- `base.css`: H1 y H2 con `font-variation-settings: "opsz" 18`, H2 a peso 500 (antes 400) y `letter-spacing: 0.02em`. Bajo 24rem la H2 baja a 1.3125rem para que "Contraindicaciones" siga entera a 320 px (medido en las 107 páginas a 320 y 390 px).
