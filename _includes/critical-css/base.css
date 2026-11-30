@@ -546,14 +546,20 @@ h5{
   overflow-wrap: break-word; /* correos y URLs largas en títulos legales a 320 px */
 }
 
-/* hyphens: la Bodoni es ancha; a 320 px corta por sílabas */
 h1,
 h2 {
   font-family: var(--font-display);
   font-weight: 500;
   letter-spacing: -0.02em;
-  -webkit-hyphens: auto;
-  hyphens: auto;
+}
+
+/* Títulos sin cortar palabras: en pantallas angostas la Bodoni baja hasta que
+   "Rejuvenecimiento" o "Contraindicaciones" caben enteras (medido a 320 px) */
+@media (max-width: 24rem) {
+  :root {
+    --font-size-h1: 1.625rem;
+    --font-size-h2: 1.5rem;
+  }
 }
 
 h1 {

@@ -89,3 +89,11 @@
   font-size: 1.05rem;
   margin-bottom: 1rem;
 }
+
+/* Igual que los tokens de base.css: a menos de 24rem los H2 bajan para no cortar palabras */
+@media (max-width: 24rem) {
+  .ivlu-benefits-section h2,
+  .international-content h2 {
+    font-size: var(--font-size-h2);
+  }
+}
