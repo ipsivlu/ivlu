@@ -16,7 +16,7 @@ Sitio bilingüe (es/en) de la clínica de las doctoras Luisa Antía e Ivonne Cam
 
 | Iniciativa | Estado | Siguiente paso | Documento |
 |---|---|---|---|
-| Paleta y fuentes de beautification.co (Bodoni Moda + Barlow, carbón y tinta) | publicado 30-nov | Logo en negro si la clínica lo envía; color del botón en el panel de Kommo | `HISTORIAL.md` 2026-11-30 |
+| Paleta y fuentes de beautification.co (Bodoni Moda + Barlow, carbón y tinta) | publicado 30-nov | Logo negro aplicado el 1-dic (sin commit); color del botón en el panel de Kommo | `HISTORIAL.md` 2026-11-30 |
 | Perfiles de las doctoras y ficha "Médica a cargo" en 19 servicios es/en | publicado 30-nov, revisado con revisor-geo | Completar con los datos de la clínica (lista abajo) | `HISTORIAL.md` 2026-11-30 |
 
 ## Pendientes nuestros: 6
@@ -42,7 +42,7 @@ Sitio bilingüe (es/en) de la clínica de las doctoras Luisa Antía e Ivonne Cam
 10. Perfiles externos para enlazar (SIRF, LinkedIn, Doctoralia).
 11. ¿Ofrecen manejo médico de la obesidad como servicio?
 12. Precios en dólares y traslados para pacientes de EE. UU. que se quitaron del inglés: ¿eran reales y con qué fuente?
-13. Logo en negro.
+13. ~~Logo en negro.~~ Recibido y aplicado el 2026-12-01.
 14. Acceso a Search Console (y GA4, Bing) de ivlumedicinaestetica.com.
 15. Revisar la ficha de Google: un revisor vio "consultorio 513"; el sitio dice 306.
 

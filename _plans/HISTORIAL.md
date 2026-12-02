@@ -23,3 +23,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 
 - Los H2 en mayúsculas (p. ej. "Testimonios de pacientes de IVLU") perdían los trazos finos: el eje `opsz` automático de Bodoni Moda daba el corte de máximo contraste a 36-44 px.
 - `base.css`: H1 y H2 con `font-variation-settings: "opsz" 18`, H2 a peso 500 (antes 400) y `letter-spacing: 0.02em`. Bajo 24rem la H2 baja a 1.3125rem para que "Contraindicaciones" siga entera a 320 px (medido en las 107 páginas a 320 y 390 px).
+
+### 2026-12-01 — Logo negro en fondos claros; el dorado queda solo en el banner oscuro
+
+- La clínica envió el logo negro (`_plans/logo-negro.png`, 4501 px). Recortado y pasado a AVIF a 2x del tamaño en pantalla: `logo.avif` nav 120 px (1,4 KB), `logo-footer.avif` 320 px (3,0 KB), `logo-section.avif` 600 px (4,9 KB) en las secciones de contacto de servicios y tecnología.
+- `banner-doctoras` (foto oscura) conserva el dorado en `logo-dorado.avif` 240 px. Las secciones pasan de `height="304"` a 300; Lummeca es/en apuntaba a un `logo-section.jpg` inexistente: ahora es `<img>` simple.
+- `assets/images/logo.png` (512 px, fondo blanco, 8 KB) ya existe: lo pedían `site.logo` y `publisher.logo`. Ahora va como `itemprop="logo"` (y `url`) en el `MedicalBusiness` de `nav.html`. Las 8 páginas legales es/en apuntaban su `og:image` a un `logo-ivlu.avif` inexistente: ahora usan `logo.png`.

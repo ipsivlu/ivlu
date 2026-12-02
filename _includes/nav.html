@@ -27,6 +27,8 @@
     <!-- Microdata para información de contacto -->
     <div itemscope itemtype="https://schema.org/MedicalBusiness" hidden>
       <span itemprop="name">IVLU Bogotá</span>
+      <link itemprop="url" href="{{ '/' | absolute_url }}">
+      <link itemprop="logo" href="{{ site.logo | absolute_url }}">
       <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
         {% include direccion-schema.html %}
       </div>
