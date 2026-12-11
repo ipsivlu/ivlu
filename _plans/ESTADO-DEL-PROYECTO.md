@@ -1,6 +1,6 @@
 # Estado del proyecto IVLU
 
-> Actualizado: 2026-11-30 · último commit registrado: 9368b2e
+> Actualizado: 2026-12-11 · último commit registrado: a0c4a6c
 
 Sitio bilingüe (es/en) de la clínica de las doctoras Luisa Antía e Ivonne Camacho en Bogotá. El 30-nov se publicaron la paleta y las fuentes de beautification.co y los perfiles de las doctoras con su hoja de vida; ahora se espera la confirmación de datos de la clínica.
 
@@ -19,7 +19,7 @@ Sitio bilingüe (es/en) de la clínica de las doctoras Luisa Antía e Ivonne Cam
 | Paleta y fuentes de beautification.co (Bodoni Moda + Barlow, carbón y tinta) | publicado 30-nov | Logo negro aplicado el 1-dic (sin commit); color del botón en el panel de Kommo | `HISTORIAL.md` 2026-11-30 |
 | Perfiles de las doctoras y ficha "Médica a cargo" en 19 servicios es/en | publicado 30-nov, revisado con revisor-geo | Completar con los datos de la clínica (lista abajo) | `HISTORIAL.md` 2026-11-30 |
 
-## Pendientes nuestros: 6
+## Pendientes nuestros: 8
 
 1. Versionar CSS y JS con `?v=` del build: sin eso, quien ya visitó el sitio puede ver el CSS viejo tras el cambio de paleta. Es además el requisito del service worker (`planes/2026-11-02-service-worker.md`).
 2. Crear `registro-cambios-seo.md` y anotar los cambios del 30-nov (ventana contaminada: core update de diciembre abierto desde el 24-nov).
@@ -27,6 +27,8 @@ Sitio bilingüe (es/en) de la clínica de las doctoras Luisa Antía e Ivonne Cam
 4. El correo dentro de 4 H2 de páginas legales se parte a 320 px.
 5. Propuesta: WhatsApp en inglés sin mensaje prellenado (`_includes/button.html` solo lo pone en español).
 6. Propuestas sin ejecutar: testimonios en inglés y preguntas de pacientes extranjeros en `/en/`; página de manejo médico de la obesidad si la clínica lo ofrece.
+7. Push del cambio de WhatsApp sin cuadro (commit a0c4a6c, local): espera el sí de Julián. Al publicar, medir la tasa de clics de WhatsApp por sesión y dispositivo, 4 semanas antes y 4 después (paso 6 del plan `~/dev/claude-personal/planes/2026-12-11-whatsapp-sin-cuadro.md`).
+8. GTM sin activador; sin acceso a GA4 con la cuenta seo (`~/dev/claude-personal/planes/2026-12-11-whatsapp-gtm-ga4-cambios.md`).
 
 ## Pendientes de la clínica: 15 datos por confirmar (pedidos el 2026-11-30)
 

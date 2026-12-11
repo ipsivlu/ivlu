@@ -29,3 +29,7 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - La clínica envió el logo negro (`_plans/logo-negro.png`, 4501 px). Recortado y pasado a AVIF a 2x del tamaño en pantalla: `logo.avif` nav 120 px (1,4 KB), `logo-footer.avif` 320 px (3,0 KB), `logo-section.avif` 600 px (4,9 KB) en las secciones de contacto de servicios y tecnología.
 - `banner-doctoras` (foto oscura) conserva el dorado en `logo-dorado.avif` 240 px. Las secciones pasan de `height="304"` a 300; Lummeca es/en apuntaba a un `logo-section.jpg` inexistente: ahora es `<img>` simple.
 - `assets/images/logo.png` (512 px, fondo blanco, 8 KB) ya existe: lo pedían `site.logo` y `publisher.logo`. Ahora va como `itemprop="logo"` (y `url`) en el `MedicalBusiness` de `nav.html`. Las 8 páginas legales es/en apuntaban su `og:image` a un `logo-ivlu.avif` inexistente: ahora usan `logo.png`.
+
+### 2026-12-11 — WhatsApp sin cuadro «¿App o WhatsApp Web?»
+- Se quita el cuadro propio; cada botón es `https://wa.me/NUM?text=…` con `target="_blank"` y la medición es un solo push al dataLayer en el clic. Commit a0c4a6c (local, sin push). Plan: `~/dev/claude-personal/planes/2026-12-11-whatsapp-sin-cuadro.md`.
+- Cambios de GTM/GA4 pendientes del sí de Julián: `~/dev/claude-personal/planes/2026-12-11-whatsapp-gtm-ga4-cambios.md`.
