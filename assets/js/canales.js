@@ -123,7 +123,8 @@
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push(datos);
       // gtag.js solo también crea google_tag_manager (con la clave G-…): hay contenedor solo si hay una clave GTM-.
-      var hayGtm = Object.keys(window.google_tag_manager || {}).some(function (k) { return /^GTM-/.test(k); });
+      var hayGtm = Object.keys(window.google_tag_manager || {}).some(function (k) { return /^GTM-/.test(k); }) ||
+        window.dataLayer.some(function (d) { return d && d["gtm.start"]; }); // contenedor aún cargando: GTM recibirá el push
       if (!hayGtm && typeof window.gtag === "function") {
         window.gtag("event", datos.event, datos);
       }
@@ -229,9 +230,15 @@
     return !/[?&]text=/.test(href) && !!(a.dataset.waText || CONFIG.message);
   }
 
+  // Compartir por WhatsApp (wa.me/?text= sin número) no es contacto: ni se repara ni se mide.
+  function ignorado(el) {
+    if (el.closest("[data-track-ignore], [data-wa-ignore]")) return true;
+    return /wa\.me\/?\?text=|whatsapp\.com\/send\/?\?text=/.test(el.getAttribute("href") || "");
+  }
+
   var reparados = 0;
   Array.prototype.forEach.call(document.querySelectorAll(SELECTOR_WA), function (el) {
-    if (el.tagName !== "A" || el.closest("[data-track-ignore], [data-wa-ignore]")) return;
+    if (el.tagName !== "A" || ignorado(el)) return;
     if (!incompleto(el)) return;
     var numero = numeroDe(el);
     if (!numero) return;
@@ -255,7 +262,7 @@
 
   function alHacerClic(e) {
     var enlace = e.target.closest("a[href], " + SELECTOR_WA);
-    if (!enlace || enlace.closest("[data-track-ignore], [data-wa-ignore]")) return;
+    if (!enlace || ignorado(enlace)) return;
 
     // Teléfono, SMS, correo y agenda.
     var metodo = metodoDe(enlace);
