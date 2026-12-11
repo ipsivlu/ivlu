@@ -27,7 +27,7 @@ Sitio bilingüe (es/en) de la clínica de las doctoras Luisa Antía e Ivonne Cam
 4. El correo dentro de 4 H2 de páginas legales se parte a 320 px.
 5. Propuesta: WhatsApp en inglés sin mensaje prellenado (`_includes/button.html` solo lo pone en español).
 6. Propuestas sin ejecutar: testimonios en inglés y preguntas de pacientes extranjeros en `/en/`; página de manejo médico de la obesidad si la clínica lo ofrece.
-7. Push del cambio de WhatsApp sin cuadro (commit a0c4a6c, local): espera el sí de Julián. Al publicar, medir la tasa de clics de WhatsApp por sesión y dispositivo, 4 semanas antes y 4 después (paso 6 del plan `~/dev/claude-personal/planes/2026-12-11-whatsapp-sin-cuadro.md`).
+7. Cambio de WhatsApp sin cuadro subido a `main` el 2026-12-11. Medir la tasa de clics de WhatsApp por sesión y dispositivo, 4 semanas antes y 4 después (paso 6 del plan `~/dev/claude-personal/planes/2026-12-11-whatsapp-sin-cuadro.md`).
 8. GTM sin activador; sin acceso a GA4 con la cuenta seo (`~/dev/claude-personal/planes/2026-12-11-whatsapp-gtm-ga4-cambios.md`).
 
 ## Pendientes de la clínica: 15 datos por confirmar (pedidos el 2026-11-30)
