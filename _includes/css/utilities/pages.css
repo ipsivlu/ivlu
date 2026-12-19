@@ -362,3 +362,43 @@
   text-transform: uppercase;
   letter-spacing: 0.18em;
 }
+
+/* Galería de la sede (sobre-nosotros / about): fotos 4:5 con pie, 2 columnas en móvil y 3 desde 48rem */
+.galeria-sede {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.galeria-sede li {
+  width: auto;
+  margin: 0;
+}
+
+@media (min-width: 48rem) {
+  .galeria-sede {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+.galeria-sede figure {
+  margin: 0;
+}
+
+.galeria-sede img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.galeria-sede figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.35;
+  color: var(--text-dark);
+}

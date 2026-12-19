@@ -33,3 +33,11 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 ### 2026-12-11 — WhatsApp sin cuadro «¿App o WhatsApp Web?»
 - Se quita el cuadro propio; cada botón es `https://wa.me/NUM?text=…` con `target="_blank"` y la medición es un solo push al dataLayer en el clic. Commit a0c4a6c (local, sin push). Plan: `~/dev/claude-personal/planes/2026-12-11-whatsapp-sin-cuadro.md`.
 - Cambios de GTM/GA4 pendientes del sí de Julián: `~/dev/claude-personal/planes/2026-12-11-whatsapp-gtm-ga4-cambios.md`.
+
+### 2026-12-19 — Fotos de la nueva sede (sin commit, en revisión de la clínica)
+
+- La clínica mandó 10 fotos de la sede nueva (`material/sede-2026-12/`). Regla: las fotos donde salen las doctoras se quedan; solo se cambian las demás.
+- Nuevas AVIF (13-38 KB): galería «Así es nuestra sede» / «Inside our clinic» en sobre-nosotros/about con 6 fotos (`.galeria-sede` en `pages.css`); recepción en contacto/contact.
+- Mediforma es/en: el hero pasa de la foto de stock `ft-loss.avif` (402 KB) al letrero real (15 KB); se arreglan `og:image` y la imagen del sitemap, que apuntaban a `mediforma-generica` (no existía).
+- og:image de contacto y gracias (es/en) apuntaba a `clinica-ivlu-fachada.avif` (no existía): ahora es `recepcion-ivlu-usaquen-bogota.jpg` 1200×630.
+- Misma fecha: Sofi envió las 8 fotos editadas (`material/editadas-2026-12-19/`). Pasadas a AVIF calidad 72 con los mismos nombres (10-24 KB); `alt` con «clínica estética en Bogotá» / «medicina estética en Bogotá» (170 búsquedas/mes cada una, Ubersuggest Colombia) y `title` propio en las 8, es/en. Mediforma toma el title de `img_title` en el front matter.
