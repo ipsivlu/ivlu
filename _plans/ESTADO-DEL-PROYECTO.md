@@ -12,6 +12,12 @@ Sitio bilingüe (es/en) de la clínica de las doctoras Luisa Antía e Ivonne Cam
 - **Formularios:** Kommo, formularios 1446983 (es) y 1447147 (en) desde `_config.yml`.
 - **Indexación:** `sitemap.xml` (main, posts, treatments). Alta en indexar-clientes [confirmar].
 
+## CSS en `_includes/css`, concatenado por layout
+
+El CSS vive en `_includes/css/{components,layout-specific,page-types,utilities}`. Cada `assets/css/<layout>.css` lo concatena con `{% include css/... %}`. El crítico es `_includes/critical-css/base.css`, en línea desde `_includes/head.html`, que también decide qué hoja carga cada página. Sin `@import` ni `style=`. El schema de las médicas sale de `_includes/schema-medica.html`.
+
+Las cinco skills locales de `.claude/skills` se retiraron el 2026-12-22: duplicaban las globales (`metodo-web`, `redaccion-geo`, `seo`) y traían testimonios, plazos y cifras inventados como ejemplo. Quedan en el historial de git.
+
 ## En curso: 2 iniciativas publicadas que esperan a la clínica
 
 | Iniciativa | Estado | Siguiente paso | Documento |
