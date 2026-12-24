@@ -13,7 +13,7 @@ excerpt: "Sensitive skin affects nearly 60% of the population and requires a spe
 
 ![Specialized medical protocol for treating sensitive and reactive skin in a dermatology clinic](/assets/images/tratamiento-pieles-sensibles-protocolo.avif){: width="800" height="450" loading="lazy" alt="Dermatologist applying specialized treatment for sensitive skin on a patient with rosacea and skin reactivity"}  
 
-# Expert Protocol for Sensitive Skin: 7 Evidence-Based Steps  
+## Expert Protocol for Sensitive Skin: 7 Evidence-Based Steps  
 
 Sensitive skin is not just a cosmetic concern but a clinical condition that affects both physical and emotional well-being. Recent studies show that up to **60% of the global population** reports experiencing some degree of skin sensitivity, with numbers rising, especially in urban environments with high pollution levels.  
 
@@ -154,4 +154,4 @@ At IVLU Bogotá, we continue to incorporate the latest dermatological advancemen
 
 ---  
 
-Want to learn more about caring for your skin? Explore our [professional facial cleansing services](/en/services/facial-cleansing/) tailored for different skin types or discover our [advanced dermatological treatments](/en/services/) for specific needs.
+Want to learn more about caring for your skin? Explore our [professional facial cleansing services](/en/technologies/facial-cleansing/) tailored for different skin types or discover our [advanced dermatological treatments](/en/aesthetic-services/) for specific needs.

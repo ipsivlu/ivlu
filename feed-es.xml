@@ -16,8 +16,7 @@ sitemap: false
     <atom:link href="{{ site.url }}/feed-es.xml" rel="self" type="application/rss+xml" />
     <language>es-CO</language>
     <copyright>Copyright {{ 'now' | date: "%Y" }}, {{ site.name }}</copyright>
-    <webfeeds:cover image="{{ site.url }}/img/banner-social.jpg" />
-    <webfeeds:icon>{{ site.url }}/img/favicon/favicon-32x32.png</webfeeds:icon>
+    <webfeeds:icon>{{ site.url }}/assets/images/favicon/apple-touch-icon.png</webfeeds:icon>
     <webfeeds:logo>{{ site.url }}{{ site.logo }}</webfeeds:logo>
     <webfeeds:accentColor>0085CA</webfeeds:accentColor>
     <webfeeds:related layout="card" target="browser"/>

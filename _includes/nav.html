@@ -75,7 +75,7 @@
     </a>
 
     <!-- Mobile Toggle Button -->
-    <button class="mobile-nav-toggle" aria-expanded="false" aria-controls="nav-menu"
+    <button class="mobile-nav-toggle" aria-expanded="false" aria-controls="nav-links"
       aria-label="{% if current_lang == 'en' %}Toggle menu{% else %}Alternar menú{% endif %}">
       <svg width="30" height="24" viewBox="0 0 30 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <line x1="0" y1="3" x2="30" y2="3" stroke="var(--text-dark)" stroke-width="3" />
@@ -86,7 +86,7 @@
 
     <!-- Navegación Principal -->
     {%- capture nav_enlaces %}
-    <div class="nav-links">
+    <div class="nav-links" id="nav-links">
       <!-- Servicios Dropdown -->
       <div class="dropdown" id="services-dropdown">
         <span class="nav-link"{% if nav_seccion == "servicios" %} aria-current="true"{% endif %}>{% if current_lang == 'en' %}Services{% else %}Servicios{% endif %}</span>

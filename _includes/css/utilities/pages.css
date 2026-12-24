@@ -252,8 +252,7 @@
   background: linear-gradient(
       rgba(245, 248, 252, 0.9),
       rgba(245, 248, 252, 0.9)
-    ),
-    url('{{ "/assets/images/bogota-skyline.avif" | relative_url }}');
+    );
   background-size: cover;
   padding: 4rem 0;
 }

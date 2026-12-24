@@ -1,7 +1,7 @@
 
-const slides = document.querySelectorAll('.testimonial-item');
-const prevBtn = document.querySelector('.testimonial-nav.prev');
-const nextBtn = document.querySelector('.testimonial-nav.next');
+const slides = document.querySelectorAll('.testimonial-item, .testimonial-slide');
+const prevBtn = document.querySelector('.testimonial-nav.prev, .carousel-btn.prev');
+const nextBtn = document.querySelector('.testimonial-nav.next, .carousel-btn.next');
 let currentIndex = 0;
 
 function showSlide(index) {

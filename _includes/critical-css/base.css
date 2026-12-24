@@ -566,8 +566,16 @@ h2 {
   }
 }
 
-h1 {
+h1,
+.titulo-h1 {
   font-size: var(--font-size-h1);
+}
+
+/* H2 con aspecto de H1: casos de éxito dentro de una página de servicio */
+.titulo-h1 {
+  color: inherit;
+  text-transform: none;
+  letter-spacing: -0.02em;
 }
 
 h2{

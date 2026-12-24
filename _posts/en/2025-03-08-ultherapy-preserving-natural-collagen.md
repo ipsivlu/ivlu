@@ -13,8 +13,6 @@ excerpt: "Collagen loss begins at age 25, accelerating over time. Ultherapy® of
 
 ![Ultherapy's focused ultrasound stimulating collagen production in deep skin layers](/assets/images/ultherapy-colageno-conservacion.avif){: width="800" height="450" loading="lazy" alt="Visualization of Ultherapy's ultrasound waves penetrating deep skin layers to stimulate collagen"}  
 
-# Preserving Natural Collagen: The Science Behind Ultherapy and Its Long-Term Benefits  
-
 Collagen is undoubtedly the most prized protein in aesthetic dermatology. It makes up approximately 80% of the skin and is responsible for its firmness, elasticity, and youthful appearance. However, starting at age 25, we lose about 1% of collagen annually, a process that accelerates significantly after 40.  
 
 This natural collagen loss explains the gradual appearance of sagging, wrinkles, and facial tissue descent that characterize aging. But what if we could not only preserve our existing collagen but also stimulate our body to produce more naturally?  
@@ -158,4 +156,4 @@ If you’re interested in learning how Ultherapy can fit into your personal coll
 
 ---  
 
-Want to learn more about other innovative treatments? Explore our [facial rejuvenation services](/en/services/) or discover the revolutionary [Morpheus8](/en/technologies/morpheus-8/) for deep collagen stimulation.  
+Want to learn more about other innovative treatments? Explore our [facial rejuvenation services](/en/aesthetic-services/) or discover the revolutionary [Morpheus8](/en/technologies/morpheus-8/) for deep collagen stimulation.  

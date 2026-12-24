@@ -13,7 +13,7 @@ excerpt: "Dutasteride and Finasteride offer effective solutions for combating an
 
 ![Visual comparison of results between Dutasteride and Finasteride treatments for androgenetic alopecia](/assets/images/tratamientos-alopecia-dutasteride-finasteride.avif){: width="800" height="450" loading="lazy" alt="Before and after showing hair recovery in patients treated with Dutasteride and Finasteride at different stages of alopecia"}  
 
-# Dutasteride vs Finasteride: The Battle Against Androgenetic Alopecia  
+## Dutasteride vs Finasteride: The Battle Against Androgenetic Alopecia  
 
 Hair loss affects millions of people worldwide, significantly impacting self-esteem and quality of life. Recent statistics show that **androgenetic alopecia** affects approximately 50% of men over 50 and up to 40% of women after menopause. Fortunately, advances in pharmacological treatments like **Dutasteride** and **Finasteride** offer effective alternatives to combat this issue.  
 
