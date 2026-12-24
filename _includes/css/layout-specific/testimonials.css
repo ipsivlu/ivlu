@@ -33,6 +33,12 @@
   position: relative;
 }
 
+/* Sobre el fondo oscuro del carrusel el autor salía en tinta oscura (contraste 1,2:1) */
+.testimonial-carousel .testimonial-author,
+.testimonial-carousel .testimonial-author span {
+  color: #fff;
+}
+
 .testimonial-slide p {
   font-style: italic;
   line-height: 1.6;
