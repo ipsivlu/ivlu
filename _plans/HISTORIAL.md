@@ -48,3 +48,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Carrusel de testimonios de implante capilar (es/en): fallaba por selectores; ahora avanza. Botón de Hydrash quitado en `/en/technologies/` (página sin publicar).
 - Medido: 108 páginas a 390 y 320 px sin desborde, sin errores de JavaScript ni 404 locales. Commit `4f1e3cb`. Informe: `~/dev/claude-personal/planes/revisiones/2026-12-23-codigo/ivlu.md`.
 - Abierto: dermatología quedó sin imagen propia para compartir; `robots.txt` bloquea `/*.xml$` a los bots que no son Google ni Bing.
+
+### 2026-12-23 — robots.txt, Hydrash y contraste del testimonio
+- `robots.txt`: se quita `Disallow: /*.xml$`, que cerraba sitemaps y feeds a los bots que no son Google ni Bing (entre ellos los de IA).
+- `en/technologies.html`: sale la tarjeta de Hydrash (página con `published: no` en es y en).
+- `_includes/css/layout-specific/testimonials.css`: autor del testimonio en blanco sobre el carrusel oscuro (medido: de rgb(46,42,57) a blanco sobre rgb(26,26,26)).
+- Medido a 1280, 390 y 320 px sin desborde. Commit `1245fdd`. Falta de la clínica: foto para la página de dermatología.

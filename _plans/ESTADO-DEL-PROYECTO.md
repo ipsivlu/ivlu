@@ -1,6 +1,6 @@
 # Estado del proyecto IVLU
 
-> Actualizado: 2026-12-23 · último commit registrado: 4f1e3cb
+> Actualizado: 2026-12-23 · último commit registrado: 1245fdd
 
 Sitio bilingüe (es/en) de la clínica de las doctoras Luisa Antía e Ivonne Camacho en Bogotá. El 30-nov se publicaron la paleta y las fuentes de beautification.co y los perfiles de las doctoras con su hoja de vida; ahora se espera la confirmación de datos de la clínica.
 
