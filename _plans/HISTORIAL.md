@@ -41,3 +41,10 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Mediforma es/en: el hero pasa de la foto de stock `ft-loss.avif` (402 KB) al letrero real (15 KB); se arreglan `og:image` y la imagen del sitemap, que apuntaban a `mediforma-generica` (no existía).
 - og:image de contacto y gracias (es/en) apuntaba a `clinica-ivlu-fachada.avif` (no existía): ahora es `recepcion-ivlu-usaquen-bogota.jpg` 1200×630.
 - Misma fecha: Sofi envió las 8 fotos editadas (`material/editadas-2026-12-19/`). Pasadas a AVIF calidad 72 con los mismos nombres (10-24 KB); `alt` con «clínica estética en Bogotá» / «medicina estética en Bogotá» (170 búsquedas/mes cada una, Ubersuggest Colombia) y `title` propio en las 8, es/en. Mediforma toma el title de `img_title` en el front matter.
+
+### 2026-12-23 — Fallas de código de la revisión con el modelo de juli
+- 13 enlaces rotos a `/en/services/…` corregidos (slugs escritos a mano en `en/aesthetic-services.html`, `en/thanks.html`, `en/blog/index.html` y 3 posts). Imágenes con 404 apuntan al `.avif` real; se quitaron las que no existen (hero de dermatología es/en, fondo `bogota-skyline`, portada del feed).
+- H1 doble en 19 páginas: `_includes/casos-exito.html` emite H2 con clase `.titulo-h1` dentro de un servicio. `aria-controls` del menú móvil apunta a `nav-links`, que ahora tiene id.
+- Carrusel de testimonios de implante capilar (es/en): fallaba por selectores; ahora avanza. Botón de Hydrash quitado en `/en/technologies/` (página sin publicar).
+- Medido: 108 páginas a 390 y 320 px sin desborde, sin errores de JavaScript ni 404 locales. Commit `4f1e3cb`. Informe: `~/dev/claude-personal/planes/revisiones/2026-12-23-codigo/ivlu.md`.
+- Abierto: dermatología quedó sin imagen propia para compartir; `robots.txt` bloquea `/*.xml$` a los bots que no son Google ni Bing.
